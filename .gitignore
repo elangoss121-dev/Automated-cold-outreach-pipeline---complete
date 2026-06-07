@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Logs and tracing
+logs/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
